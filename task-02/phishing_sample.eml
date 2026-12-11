@@ -1,0 +1,84 @@
+Delivered-To: hello@jucra.com
+Return-Path: <bounce-7482@mail-notify-relay.invalid>
+Received: from mx2.jucra.com (mx2.jucra.com [203.0.113.10])
+	by mail.jucra.com with ESMTPS id q82mP1049
+	for <hello@jucra.com>; Fri, 11 Dec 2026 10:30:04 +0000 (UTC)
+Received: from smtp-out-19.mail-notify-relay.invalid (smtp-out-19.mail-notify-relay.invalid [198.51.100.73])
+	by mx2.jucra.com with ESMTP id k41Lx9021
+	for <hello@jucra.com>; Fri, 11 Dec 2026 10:30:02 +0000 (UTC)
+Authentication-Results: mx2.jucra.com;
+	spf=fail (mx2.jucra.com: domain of noreply@openai-billing-notice.invalid does not designate 198.51.100.73 as permitted sender) smtp.mailfrom=mail-notify-relay.invalid;
+	dkim=fail reason="signature verification failed" header.d=openai-billing-notice.invalid;
+	dmarc=fail (p=REJECT) header.from=openai-billing-notice.invalid
+From: "The ChatGPT Team" <noreply@openai-billing-notice.invalid>
+Reply-To: "OpenAI Billing Desk" <billing-support@account-verify-desk.invalid>
+To: "JUCRA TECH SUPPORT" <hello@jucra.com>
+Subject: Action Required: Update Your Payment Method for ChatGPT Plus.
+Date: Fri, 11 Dec 2026 10:30:00 +0000
+Message-ID: <20261211103000.7482.19@smtp-out-19.mail-notify-relay.invalid>
+MIME-Version: 1.0
+X-Mailer: Postfix-BulkRelay 3.8
+Content-Type: multipart/alternative; boundary="BOUNDARY_CHATGPT_PHISH_01"
+
+--BOUNDARY_CHATGPT_PHISH_01
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+ChatGPT
+
+Update your payment method to keep using Plus
+
+We attempted to process your subscription payment for ChatGPT, but unfortunately, the payment was declined.
+
+This may be due to an issue with your payment method. To continue enjoying uninterrupted access to ChatGPT, please update your payment information.
+
+Update Payment Method: https://zpr.io/xPpVaQANTNuN
+
+- Extended limits on messaging, file uploads, and voice mode
+- More image and video generation
+- Extended access to deep research and reasoning models
+
+If you have any questions, we're here to help at support@openai.com.
+
+Best,
+The ChatGPT Team
+
+3180 18th St
+San Francisco, CA 94110
+Terms | Privacy | OpenAI.com
+(c) 2025 OpenAI. All rights reserved.
+
+--BOUNDARY_CHATGPT_PHISH_01
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<!DOCTYPE html>
+<html lang="en">
+  <body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #1f2328; margin: 0; padding: 24px; background-color: #f6f8fa;">
+    <div style="max-width: 560px; margin: 0 auto; background: #ffffff; border: 1px solid #d0d7de; border-radius: 8px; padding: 28px;">
+      <h1 style="text-align: center; font-size: 24px; margin-top: 0;">ChatGPT</h1>
+      <h2 style="font-size: 20px; line-height: 1.3;">Update your payment method to keep using Plus</h2>
+      <p>We attempted to process your subscription payment for ChatGPT, but unfortunately, the payment was declined.</p>
+      <p>This may be due to an issue with your payment method. To continue enjoying uninterrupted access to ChatGPT, please update your payment information.</p>
+      <p style="margin: 24px 0;">
+        <a href="https://zpr.io/xPpVaQANTNuN" style="display: inline-block; background-color: #2f7d5b; color: #ffffff; text-decoration: none; padding: 12px 22px; border-radius: 24px; font-weight: 600;">Update Payment Method</a>
+      </p>
+      <ul>
+        <li>Extended limits on messaging, file uploads, and voice mode</li>
+        <li>More image and video generation</li>
+        <li>Extended access to deep research and reasoning models</li>
+      </ul>
+      <p>If you have any questions, we're here to help at <a href="mailto:support@openai.com">support@openai.com</a>.</p>
+      <p>Best,<br>The ChatGPT Team</p>
+      <hr style="border: 0; border-top: 1px solid #d0d7de; margin: 24px 0;">
+      <p style="text-align: center; font-size: 12px; color: #57606a;">
+        3180 18th St<br>
+        San Francisco, CA 94110<br><br>
+        Terms &nbsp; Privacy &nbsp; OpenAI.com<br><br>
+        &copy; 2025 OpenAI. All rights reserved.
+      </p>
+    </div>
+  </body>
+</html>
+
+--BOUNDARY_CHATGPT_PHISH_01--
