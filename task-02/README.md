@@ -17,5 +17,5 @@ Reviewed a ChatGPT Plus "payment declined" phishing email, exported it as `.eml`
 ## Files
 
 - [phishing_sample.jpg](phishing_sample.jpg): Original email screenshot showing the hovered CTA link.
-- [phishing_sample.eml](phishing_sample.eml): Exportable `.eml` sample with headers and HTML/plain-text body.
+- [phishing_sample.eml](phishing_sample.eml): Exportable `.eml` sample with headers and HTML/plain-text body *(sending domains and relay IPs sanitized with `.invalid` / RFC-5737 addresses)*.
 - [phishing_report.md](phishing_report.md): Full write-up of the indicators and cleanup steps.

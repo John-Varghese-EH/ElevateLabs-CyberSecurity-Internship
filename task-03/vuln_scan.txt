@@ -1,0 +1,27 @@
+# Nmap 7.993 scan initiated Tue Dec 15 18:39:10 2026 as: nmap -sT -sV --script "vuln and not dos" --script-timeout 15s -T4 -oN vuln_scan.txt -oX vuln_scan.xml 127.0.0.1 192.168.240.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.00015s latency).
+Not shown: 995 closed tcp ports (conn-refused)
+PORT     STATE SERVICE    VERSION
+53/tcp   open  tcpwrapped
+631/tcp  open  ipp        CUPS 2.4
+| vulners: 
+|   cpe:/a:apple:cups:2.4: 
+|     	CVE-2024-47850	7.5	https://vulners.com/cve/CVE-2024-47850
+|_    	CVE-2022-26691	7.2	https://vulners.com/cve/CVE-2022-26691
+|_http-server-header: CUPS/2.4 IPP/2.1
+|_http-aspnet-debug: ERROR: Script execution failed (use -d to debug)
+1080/tcp open  socks4     (Connection rejected or failed; connections possibly ok)
+3000/tcp open  http       Node.js Express framework
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+8082/tcp open  http       Uvicorn
+|_http-dombased-xss: Couldn't find any DOM based XSS.
+|_http-csrf: Couldn't find any CSRF vulnerabilities.
+|_http-vuln-cve2015-1427: ERROR: Script execution failed (use -d to debug)
+|_http-stored-xss: Couldn't find any stored XSS vulnerabilities.
+|_http-server-header: uvicorn
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Dec 15 18:40:15 2026 -- 2 IP addresses (1 host up) scanned in 65.59 seconds

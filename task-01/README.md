@@ -8,7 +8,7 @@ Scanned my local host and virtual subnet with Nmap to see which TCP ports were o
 - **Interfaces checked (`ip -4 -brief addr`):**
   - `lo` (`127.0.0.1/8`)
   - `waydroid0` (`192.168.240.1/24`)
-  - `wlan0` (`172.25.188.149/19`, skipped because it is a shared Wi-Fi network)
+  - `wlan0` (`172.25.x.x/19`, IP masked for privacy; skipped because it is a shared Wi-Fi network)
 - **Targets scanned:** `127.0.0.1` and `192.168.240.0/24`
 
 ## Commands
